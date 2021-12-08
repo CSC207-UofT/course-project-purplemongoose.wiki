@@ -1,0 +1,1 @@
+kard is a program that aims to bring the act of sharing business cards to the 21st century.
